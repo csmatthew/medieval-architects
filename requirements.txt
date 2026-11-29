@@ -1,14 +1,11 @@
 asgiref==3.11.1
-black==26.5.1
 click==8.4.2
 colorama==0.4.6
-cssbeautifier==2.0.3
 Django==6.0.5
 django-allauth==65.18.0
-djlint==1.40.10
 EditorConfig==0.17.1
 et_xmlfile==2.0.0
-jsbeautifier==2.0.3
+gunicorn==27.0.1
 json5==0.15.0
 mypy_extensions==1.1.0
 numpy==2.5.1

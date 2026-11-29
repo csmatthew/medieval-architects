@@ -1,0 +1,4 @@
+black==26.5.1
+cssbeautifier==2.0.3
+djlint==1.40.10
+jsbeautifier==2.0.3
